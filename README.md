@@ -1,8 +1,8 @@
 # Roblox-Print
-It calls the print function and print any text into roblox's console. 
+It calls the print function and outputs any text to Roblox’s console.
 # To update the address
 "Module code did not return exactly one value"
 
 "Video recording started"
 
-(Not working anymore because of Byfron)
+Status: Not working anymore because of Byfron.
