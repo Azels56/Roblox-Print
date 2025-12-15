@@ -5,4 +5,4 @@ It calls the print function and print any text into roblox's console.
 
 "Video recording started"
 
-[Not working anymore]
+(Not working anymore because of Byfron)
